@@ -1,0 +1,1 @@
+import{d as e,c as o,o as t}from"./app-Gl9NnYmY.js";const s={src:"/public/justlogo.png",height:"80px",width:"100px"},a=e({inheritAttrs:!1,__name:"AppLogoIcon",props:{className:{}},setup(p){return(c,n)=>(t(),o("img",s))}});export{a as _};

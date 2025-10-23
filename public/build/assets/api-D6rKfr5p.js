@@ -1,0 +1,1 @@
+import{E as t}from"./app-Gl9NnYmY.js";const e=document.querySelector('meta[name="csrf-token"]')?.getAttribute("content"),a=t.create({baseURL:"https://globaltradeu.com/api",headers:{"Content-Type":"application/json","X-CSRF-TOKEN":e??"","X-Requested-With":"XMLHttpRequest"}});export{a};
